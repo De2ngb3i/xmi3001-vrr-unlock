@@ -10,6 +10,7 @@
 > - **Back up your flash first** (read it twice, compare hashes) and keep the dump. If you do not understand the risk, **do not flash**.
 > - **Provided "as is", without warranty of any kind. The author accepts no responsibility or liability** for any damage, bricked hardware, lost data, voided warranty or any other consequences. **You use it entirely at your own risk.**
 > - No vendor firmware or driver binaries are included in this repository.
+> - Xiaomi, NVIDIA, G-SYNC, FreeSync and all other product names are trademarks or registered trademarks of their respective owners. They are used here only to describe compatibility.
 
 ## What this is
 

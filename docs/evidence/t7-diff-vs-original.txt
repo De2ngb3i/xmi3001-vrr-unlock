@@ -3,18 +3,14 @@ T7 image      : sha256 7047ee764e092a6a1bafc6298e50d23e8ab0f4b98c9748c4ca15a4393
 container CRC32 (orig) = 0x82999c55
 container CRC32 (T7)   = 0x0271c53b
 
-flash 0x10014..0x10017 (4 bytes): flash descriptor: container CRC32 (LE) over [0x30080,0xD40BC)
+All byte changes are produced by tools/patch-flash.js; the raw code bytes are not reproduced here.
+
+flash 0x10014..0x10017 (4 bytes): container CRC32 (LE) over [0x30080,0xD40BC)
   orig: 55 9c 99 82
   T7  : 3b c5 71 02
-flash 0x30244..0x30247 (4 bytes): crt0 entry jump (runtime 0x2001C4): bg.j 0x276CAF -> 0x202200
-  orig: e4 0e d5 d7
-  T7  : e4 00 40 79
-flash 0x32280..0x322db (92 bytes): installer (runtime 0x202200): writes 3 RAM patches + sync + bg.j 0x276CAF
-  orig: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  T7  : c0 e0 04 21 c8 e7 f2 7f 51 00 e7 19 07 00 51 00 fc 19 07 01 51 00 5f 19 07 02 51 00 c2 19 07 03 c0 e0 04 21 c8 e7 4a 2f 51 00 2c 19 07 00 51 00 00 19 07 01 51 00 32 19 07 02 c0 e0 04 21 c8 e7 4a 5e 51 00 2c 19 07 00 51 00 00 19 07 01 51 00 03 19 07 02 f4 00 00 05 e4 0e 94 af
-flash 0x322e0..0x322fa (27 bytes): stub (runtime 0x202260): call 0x124C7, 0x1120B(port,1), 0x12842(port,7,0xC0), bg.j 0x21F283
-  orig: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-  T7  : e4 02 74 ce 88 6b 98 81 e4 02 4f 46 88 6b 98 87 50 a0 c0 e4 02 7b 9e e4 03 a0 19
+flash 0x30244..0x30247 (4 bytes): crt0 entry jump (runtime 0x2001C4): bg.j 0x276CAF -> bg.j 0x202200
+flash 0x32280..0x322DB (92 bytes): installer (runtime 0x202200), previously 0x00: writes 3 RAM patches + cache sync + bg.j 0x276CAF
+flash 0x322E0..0x322FA (27 bytes): stub (runtime 0x202260), previously 0x00: call 0x124C7, 0x1120B(port,1), 0x12842(port,7,0xC0), bg.j 0x21F283
 
 total differing bytes: 109 (all within 0x10014..0x10017 and 0x30244..0x322FA)
 differing bytes outside listed regions: 0

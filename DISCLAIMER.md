@@ -1,7 +1,9 @@
 # Disclaimer
 
 This is an unofficial, personal hobby project. It is not affiliated with, endorsed by, or supported
-by Xiaomi, NVIDIA, or MediaTek/MStar.
+by Xiaomi, NVIDIA, or MediaTek/MStar. Xiaomi, NVIDIA, G-SYNC, FreeSync and all other product names
+are trademarks or registered trademarks of their respective owners; they are used here only to
+describe compatibility.
 
 The tools in this repository modify the firmware of a third-party monitor over the DDC / MStar ISP
 interface. **Flashing modified firmware is inherently risky**: a failed or wrong flash can
