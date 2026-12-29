@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
+
 # XMI3001 VRR Unlock — Xiaomi 2K Monitor A27Qi (2026)
 
 > ## ⚠️ READ THIS FIRST — DISCLAIMER
@@ -8,8 +10,6 @@
 > - **Back up your flash first** (read it twice, compare hashes) and keep the dump. If you do not understand the risk, **do not flash**.
 > - **Provided "as is", without warranty of any kind. The author accepts no responsibility or liability** for any damage, bricked hardware, lost data, voided warranty or any other consequences. **You use it entirely at your own risk.**
 > - No vendor firmware or driver binaries are included in this repository.
-
-*Русская версия: [README.ru.md](README.ru.md)*
 
 ## What this is
 
