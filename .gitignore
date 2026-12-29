@@ -1,0 +1,13 @@
+# Local firmware dumps and generated images (never commit vendor firmware)
+*.bin
+*.hex
+*.sys
+*.exe
+*.dll
+*.csv
+*.log
+
+# Build output
+node_modules/
+obj/
+bin/

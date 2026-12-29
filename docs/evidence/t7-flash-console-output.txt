@@ -1,0 +1,28 @@
+# T7 flash - console output captured from the agent session transcript
+# (tool call 2026-12-29T12:47:06Z -> tool result 2026-12-29T12:50:25Z; 15:47-15:50 MSK)
+#
+# Command that produced it:
+#   powershell -NoProfile -ExecutionPolicy Bypass -File scripts/mstar-flash-write.ps1 -Patched "patch/flash-t7-ignore-bit.bin"
+#
+# Image flashed: patch/flash-t7-ignore-bit.bin
+#   sha256 7047ee764e092a6a1bafc6298e50d23e8ab0f4b98c9748c4ca15a4393389dcda
+#   container CRC32 0x0271c53b (flash 0x10014, LE bytes 3b c5 71 02)
+#   base dump: backup/xmi3001-flash-dump1.bin (sha256 01727fa3...0463f7)
+# Note: mstar-flash-write.ps1 prints this to stdout only; it does not write a log file.
+
+--- console output ---
+XMI EDID found on displayMask 0x100
+mask=0x100
+MSTAR entered at attempt 0
+SR before = 0x00
+erase sector 0x32000
+  erase done ok=True
+sector 0x32000 verify: mismatches=0 -> OK
+erase sector 0x30000
+  erase done ok=True
+sector 0x30000 verify: mismatches=0 -> OK
+erase sector 0x10000
+  erase done ok=True
+sector 0x10000 verify: mismatches=0 -> OK
+ALL SECTORS OK, exited ISP (0x24)
+--- end ---

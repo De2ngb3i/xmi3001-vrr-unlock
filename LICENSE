@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 the xmi3001-vrr-unlock authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+ADDITIONAL DISCLAIMER - FIRMWARE MODIFICATION (part of the license)
+
+This Software includes tools and instructions that modify the firmware of a
+third-party monitor over the Display Data Channel (DDC) / MStar ISP interface.
+Flashing modified firmware is inherently risky: it can permanently damage
+("brick") the device, void its warranty, and cause loss of settings or data.
+Recovery may require opening the device and using an external SPI programmer.
+
+The author(s) and copyright holder(s) are NOT responsible or liable, to the
+maximum extent permitted by applicable law, for any direct, indirect,
+incidental, special, consequential or punitive damages, or for any loss of
+use, data, warranty, profits, or hardware, resulting from the use, misuse,
+or inability to use this Software or any firmware image produced with it.
+You perform all modifications entirely at your own risk and assume full
+responsibility for any consequences.
+
+Some jurisdictions do not allow the exclusion or limitation of liability, so
+the above limitations may not apply to you in full; in such cases liability
+is limited to the minimum extent permitted by law.
+
+This license applies only to the original code, documentation and patch
+descriptions in this repository. It does not grant any rights to third-party
+firmware, drivers, trademarks or other materials, none of which are
+distributed here.

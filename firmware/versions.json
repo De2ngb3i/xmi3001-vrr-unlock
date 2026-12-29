@@ -1,0 +1,33 @@
+{
+  "monitor": {
+    "name": "Xiaomi 2K Monitor A27Qi (2026)",
+    "aliases": ["Xiaomi A27Qi 2026", "P27QDA-RAGL"],
+    "edid_id": "XMI3001",
+    "edid_name": "Mi Monitor",
+    "size": "27\"",
+    "mode": "2560x1440@120Hz",
+    "note": "Not the 2025 A27Qi (100 Hz); this patch is for the 2026 120 Hz model only."
+  },
+  "firmware": {
+    "version": "V0.0.7",
+    "build": "20250818_141226",
+    "build_date": "2025-08-18T14:12:26",
+    "scaler_family": "MStar MST9U",
+    "firmware_model_string": "C-SG2701G03-2"
+  },
+  "supported_dump": {
+    "size": 2097152,
+    "sha256": "01727fa36b5161fdd43f5714b723b5b4f072e5e92348de065c106345080463f7"
+  },
+  "tested_patch": {
+    "name": "T7",
+    "sha256": "7047ee764e092a6a1bafc6298e50d23e8ab0f4b98c9748c4ca15a4393389dcda",
+    "container_crc32": "0x0271c53b"
+  },
+  "verification": {
+    "units_tested": 1,
+    "result": "VRR / G-SYNC Compatible works with the stock signed NVIDIA driver, Secure Boot ON, across reboots",
+    "driver_at_test": "32.0.16.2147 (621.47)",
+    "flash_method": "MStar ISP gateway, I2C 0x49 over HDMI DDC, sectors 0x10000 / 0x30000 / 0x32000"
+  }
+}
